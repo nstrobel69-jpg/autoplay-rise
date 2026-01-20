@@ -2,21 +2,14 @@
 <html>
 <head>
   <meta charset="UTF-8">
-  <title>AutoPlay Audio/Video</title>
-  <style>
-    body { margin: 0; }
-  </style>
+  <title>AutoPlay Audio</title>
 </head>
 <body>
 
-<video id="myVideo" width="1" height="1" autoplay muted playsinline>
-  <source src="YOUR_VIDEO_FILE.mp4" type="video/mp4">
-</video>
-
-<audio id="myAudio" src="YOUR_AUDIO_FILE.mp3"></audio>
+<audio id="myAudio" src="https://raw.githubusercontent.com/nstrobel69-jpg/autoplay-rise/refs/heads/main/test.m4a"></audio>
 
 <script>
-  // play audio after the page is clicked once
+  // play audio after one click (required by browsers)
   document.body.addEventListener("click", function() {
     document.getElementById("myAudio").play();
   }, { once: true });
