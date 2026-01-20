@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>AutoPlay Audio/Video</title>
+  <style>
+    body { margin: 0; }
+  </style>
+</head>
+<body>
+
+<video id="myVideo" width="1" height="1" autoplay muted playsinline>
+  <source src="YOUR_VIDEO_FILE.mp4" type="video/mp4">
+</video>
+
+<audio id="myAudio" src="YOUR_AUDIO_FILE.mp3"></audio>
+
+<script>
+  // play audio after the page is clicked once
+  document.body.addEventListener("click", function() {
+    document.getElementById("myAudio").play();
+  }, { once: true });
+</script>
+
+</body>
+</html>
